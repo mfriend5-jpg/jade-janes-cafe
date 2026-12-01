@@ -1,6 +1,6 @@
-
 /* Jade & Janes Café & Bakery Color Palette */
 @import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap');
+
 :root {
     --text: #294d3c;
     --background: #f8f4eb;
@@ -78,7 +78,8 @@ table {
     background-color: #327051;
 }
 
-th, td {
+th,
+td {
     border: 1px solid #35e3c3;
     padding: 12px;
     text-align: left;
@@ -126,6 +127,7 @@ main li p {
     margin-top: 5px;
     margin-bottom: 10px;
 }
+
 .home-image {
     display: block;
     width: 100%;
@@ -262,7 +264,9 @@ body {
     line-height: 1.8;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     font-family: 'Playfair Display', Georgia, serif;
     font-weight: 600;
 }
@@ -280,7 +284,12 @@ h3 {
     font-size: 1.4em;
 }
 
-nav, form, form input, form textarea, table, footer {
+nav,
+form,
+form input,
+form textarea,
+table,
+footer {
     font-family: 'Poppins', Arial, sans-serif;
 }
 
@@ -290,7 +299,8 @@ nav a {
     letter-spacing: 0.5px;
 }
 
-header, footer {
+header,
+footer {
     color: #ffffff;
 }
 
@@ -307,7 +317,8 @@ main a {
     font-weight: 600;
 }
 
-h2, h3 {
+h2,
+h3 {
     color: var(--text);
 }
 
@@ -367,7 +378,8 @@ main p {
     margin-bottom: 20px;
 }
 
-main img, .baking-video {
+main img,
+.baking-video {
     border-radius: 15px;
     box-shadow: 0 5px 15px rgba(41, 77, 60, 0.15);
 }
@@ -408,7 +420,8 @@ th {
     font-weight: 500;
 }
 
-th, td {
+th,
+td {
     padding: 14px;
     border: none;
     border-bottom: 1px solid #dce7dd;
@@ -430,12 +443,14 @@ form {
     box-shadow: 0 4px 15px rgba(41, 77, 60, 0.12);
 }
 
-form input, form textarea {
+form input,
+form textarea {
     background-color: #faf8f3;
     border: 1px solid #b9c9bb;
 }
 
-form input:focus, form textarea:focus {
+form input:focus,
+form textarea:focus {
     outline: 2px solid var(--secondary);
 }
 
